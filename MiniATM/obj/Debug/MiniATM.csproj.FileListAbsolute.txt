@@ -1,0 +1,7 @@
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\bin\Debug\MiniATM.exe.config
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\bin\Debug\MiniATM.exe
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\bin\Debug\MiniATM.pdb
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\obj\Debug\MiniATM.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\obj\Debug\MiniATM.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\obj\Debug\MiniATM.exe
+C:\Users\user\OneDrive\Masaüstü\C#\MiniATM\MiniATM\obj\Debug\MiniATM.pdb
